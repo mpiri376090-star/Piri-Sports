@@ -1,0 +1,391 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجموعه‌های ورزشی پیری — تایید رزرو و پرداخت نهایی (موبایل)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00515A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F6B75',
+        'on-primary-container': '#9DE9F4',
+        'secondary': '#904D00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE932C',
+        'on-secondary-container': '#663500',
+        'surface': '#F7FAFA',
+        'surface-dim': '#D8DADB',
+        'surface-bright': '#F7FAFA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F4F4',
+        'surface-container': '#ECEEEF',
+        'surface-container-high': '#E6E9E9',
+        'surface-container-highest': '#E0E3E3',
+        'on-surface': '#181C1D',
+        'surface-variant': '#DAE4E6',
+        'on-surface-variant': '#3F484A',
+        'outline': '#6F797A',
+        'outline-variant': '#BEC8CA',
+        'inverse-surface': '#2D3132',
+        'inverse-on-surface': '#EEF1F1',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#95F8A7',
+        'on-success-container': '#00210A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[884px] bg-surface text-on-surface font-body overflow-x-hidden flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Mobile Contextual Header -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="w-full max-w-md mx-auto px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="mobile.html" aria-label="بازگشت به انتخاب سانس" class="w-9 h-9 rounded-DEFAULT bg-surface-container-low border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-display-lg-mobile text-on-surface leading-none" data-design-text-token="display-lg-mobile">
+            تایید رزرو و پرداخت
+          </h1>
+          <p class="font-body text-label-sm text-on-surface-variant mt-0.5" data-design-text-token="label-sm">
+            مرحله ۳ از ۳ • بازبینی و تسویه نهایی
+          </p>
+        </div>
+      </div>
+
+      <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+        گام آخر
+      </span>
+    </div>
+  </header>
+
+  <!-- Main Mobile Content -->
+  <main class="flex-1 w-full max-w-md mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+    <!-- Booking Summary Card -->
+    <section aria-labelledby="summary-heading" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-2 pb-gutter-xs border-b border-outline-variant">
+        <h2 id="summary-heading" class="font-title text-title-md text-on-surface flex items-center gap-1.5" data-design-text-token="title-md">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">receipt_long</span>
+          <span>خلاصه سانس</span>
+        </h2>
+        <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">کد: PIRI-۴۸۲۱</span>
+      </div>
+
+      <div class="rounded-DEFAULT bg-surface-container-low border border-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCd-FewHPGro6mdAHa8-UgK34Ishrz8D43h1-Lkzuz_ZJihzsiCcakCWwmix1wofOTY39y77ymJ40fTEHvpNf2t9AsuZ-pRfFpLqmnfsEhyC910R-frWOC3YtoepiT0-jNR_wusJtMnVnCgHuN3APSDzJuuGlI8HkKnE2YsQ1mushr-yQYemX0mi-rA0xmn0HnvnHqixOprZzDgWL2iEoOTQ2o5Y9fiFvVFgSi5JZb1MMuRv9bTEQ" alt="تصویر سالن ورزشی امام علی (ع)" class="w-20 h-16 object-cover rounded-DEFAULT border border-outline-variant shrink-0">
+        <div class="flex flex-col gap-0.5 min-w-0">
+          <span class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">سالن امام علی (ع)</span>
+          <span class="font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">شنبه ۲۲ آذر • ۱۸:۰۰ – ۱۹:۳۰</span>
+          <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">سانس ثابت (هفتگی) • ۹۰ دقیقه</span>
+        </div>
+      </div>
+
+      <fieldset class="flex flex-col gap-1">
+        <legend class="font-label text-label-sm text-on-surface mb-0.5" data-design-text-token="label-sm">انتخاب توپ (اختیاری)</legend>
+        <div class="grid grid-cols-3 gap-gutter-xs">
+          <label class="cursor-pointer">
+            <input type="radio" name="confirm-ball" value="none" checked onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">بدون توپ</span>
+              <span class="block font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="confirm-ball" value="normal" onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">توپ معمولی</span>
+              <span class="block font-body text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۵۰,۰۰۰</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="confirm-ball" value="original" onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">توپ اورجینال</span>
+              <span class="block font-body text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۱۰۰,۰۰۰</span>
+            </div>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="rounded-DEFAULT bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-1 text-label-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-on-surface-variant" data-design-text-token="label-sm">رزروکننده</span>
+          <span class="font-title text-on-surface" data-design-text-token="label-sm">رضا کریمی</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-label text-on-surface-variant" data-design-text-token="label-sm">شماره تماس‌ها</span>
+          <span class="font-title text-on-surface tabular-nums" dir="ltr" data-design-text-token="label-sm">09141112233 / 09144445566</span>
+        </div>
+        <div id="confirm-ball-row" class="flex items-center justify-between" hidden>
+          <span id="confirm-ball-label" class="font-label text-on-surface-variant" data-design-text-token="label-sm">اجاره توپ</span>
+          <span id="confirm-ball-price" class="font-title text-on-surface tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+        </div>
+        <div class="flex items-center justify-between pt-1 mt-1 border-t border-outline-variant">
+          <span id="confirm-total-label" class="font-label text-on-surface-variant" data-design-text-token="label-sm">جمع کل رزرو</span>
+          <span id="confirm-total-price" class="font-title text-title-md text-primary tabular-nums" data-design-text-token="title-md">۵۵۰,۰۰۰ تومان</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-label text-on-surface-variant" data-design-text-token="label-sm">مانده در محل</span>
+          <span id="remaining-balance" class="font-title text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Payment Form -->
+    <section aria-labelledby="payment-heading" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+      <div class="pb-gutter-xs border-b border-outline-variant flex items-center justify-between">
+        <div>
+          <h2 id="payment-heading" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">پرداخت نهایی (اختیاری)</h2>
+          <p class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">واریز کارت‌به‌کارت به حساب مجموعه</p>
+        </div>
+        <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">verified_user</span>
+      </div>
+
+      <form id="final-payment-form" onsubmit="confirmFinalPayment(event)" class="flex flex-col gap-gutter-sm">
+        <fieldset class="flex flex-col gap-gutter-xs">
+          <legend class="sr-only">انتخاب مبلغ پرداخت</legend>
+          <label class="cursor-pointer">
+            <input type="radio" name="final-pay-mode" value="full" checked onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">تسویه کامل مبلغ</span>
+              <span id="full-option-amount" class="font-title text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۵۵۰,۰۰۰ تومان</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="final-pay-mode" value="deposit" onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">پرداخت بیعانه</span>
+              <span class="font-title text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۲۰۰,۰۰۰ تومان</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="final-pay-mode" value="none" onchange="updateFinalPaymentMode()" class="sr-only peer">
+            <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+              <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">پرداخت در محل</span>
+              <span class="font-title text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+            </div>
+          </label>
+        </fieldset>
+
+        <div id="gateway-card-panel" class="rounded-md bg-surface-container-low border border-primary p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">درگاه کارت‌به‌کارت</span>
+            <span id="payable-badge" class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">۵۵۰,۰۰۰ تومان</span>
+          </div>
+          <div class="rounded-DEFAULT bg-surface-container-lowest border border-outline-variant p-gutter-sm flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-title text-label-lg text-on-surface tabular-nums" dir="ltr" data-design-text-token="label-lg">5892-1014-7323-0890</span>
+              <button type="button" onclick="copyGatewayCard()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-DEFAULT bg-surface-container text-primary font-label text-label-sm">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                <span id="copy-btn-text" data-design-text-token="label-sm">کپی</span>
+              </button>
+            </div>
+            <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">به نام: محمد پیری قدیم</span>
+          </div>
+          <input id="final-ref-input" type="text" dir="ltr" inputmode="numeric" placeholder="۴ رقم آخر کارت یا کد پیگیری (اختیاری)" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface text-left tabular-nums placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+        </div>
+
+        <div class="font-body text-label-sm text-on-surface-variant bg-surface-container-low rounded-DEFAULT px-3 py-2 flex items-start gap-gutter-xs" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">sms</span>
+          <span class="tabular-nums">برای ارسال پیامک باید سرویس پیامکی متصل شود و سانس پس از تایید مدیر قطعی خواهد شد.</span>
+        </div>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span id="final-submit-label" data-design-text-token="label-lg">تایید نهایی و پرداخت ۵۵۰,۰۰۰ تومان</span>
+        </button>
+      </form>
+
+      <!-- Final Receipt State -->
+      <div id="final-receipt-state" class="rounded-md bg-success-container text-on-success-container p-gutter-md flex flex-col gap-gutter-sm" hidden>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">task_alt</span>
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">درخواست رزرو و پرداخت ثبت شد</h3>
+        </div>
+        <p id="final-receipt-text" class="font-body text-body-md tabular-nums" data-design-text-token="body-md"></p>
+        <a href="mobile.html" class="mt-1 w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg">
+          <span data-design-text-token="label-lg">بازگشت به صفحه اصلی رزرو</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant mt-gutter-md">
+    <div class="w-full max-w-md mx-auto px-gutter-md py-gutter-md flex flex-col gap-1 text-center text-label-sm text-on-surface-variant font-body tabular-nums">
+      <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">مجموعه‌های ورزشی پیری</span>
+      <span data-design-text-token="label-sm">پشتیبانی و پیامک رزرو: ۰۹۱۴۹۲۰۷۸۹۹</span>
+      <span data-design-text-token="label-sm">شماره کارت: <span dir="ltr" class="inline-block">5892-1014-7323-0890</span> (محمد پیری قدیم)</span>
+    </div>
+  </footer>
+
+  <script>
+    const SLOT_PRICE = 550000;
+    const BALL_OPTIONS = {
+      none: { label: 'بدون توپ', price: 0 },
+      normal: { label: 'توپ معمولی', price: 50000 },
+      original: { label: 'توپ اورجینال', price: 100000 }
+    };
+    const DEPOSIT_AMOUNT = 200000;
+    const toPersianDigits = (str) => String(str).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    const formatToman = (amount) => `${toPersianDigits(amount.toLocaleString('en-US'))} تومان`;
+
+    function getBallKey() {
+      const checked = document.querySelector('input[name="confirm-ball"]:checked');
+      return checked ? checked.value : 'none';
+    }
+
+    function getPayMode() {
+      const checked = document.querySelector('input[name="final-pay-mode"]:checked');
+      return checked ? checked.value : 'full';
+    }
+
+    function updateFinalPaymentMode() {
+      const ball = BALL_OPTIONS[getBallKey()];
+      const totalAmount = SLOT_PRICE + ball.price;
+      const mode = getPayMode();
+
+      const ballRow = document.getElementById('confirm-ball-row');
+      if (ball.price > 0) {
+        ballRow.hidden = false;
+        document.getElementById('confirm-ball-label').textContent = `اجاره ${ball.label}`;
+        document.getElementById('confirm-ball-price').textContent = formatToman(ball.price);
+      } else {
+        ballRow.hidden = true;
+      }
+
+      document.getElementById('confirm-total-price').textContent = formatToman(totalAmount);
+      document.getElementById('full-option-amount').textContent = formatToman(totalAmount);
+
+      const gatewayPanel = document.getElementById('gateway-card-panel');
+      const payableBadge = document.getElementById('payable-badge');
+      const remainingEl = document.getElementById('remaining-balance');
+      const submitLabel = document.getElementById('final-submit-label');
+
+      if (mode === 'full') {
+        gatewayPanel.hidden = false;
+        payableBadge.textContent = formatToman(totalAmount);
+        remainingEl.textContent = '۰ تومان (تسویه کامل)';
+        submitLabel.textContent = `تایید و پرداخت ${formatToman(totalAmount)}`;
+      } else if (mode === 'deposit') {
+        gatewayPanel.hidden = false;
+        payableBadge.textContent = formatToman(DEPOSIT_AMOUNT);
+        remainingEl.textContent = formatToman(totalAmount - DEPOSIT_AMOUNT);
+        submitLabel.textContent = `تایید و پرداخت بیعانه (${formatToman(DEPOSIT_AMOUNT)})`;
+      } else {
+        gatewayPanel.hidden = true;
+        remainingEl.textContent = formatToman(totalAmount);
+        submitLabel.textContent = 'تایید نهایی (پرداخت در محل)';
+      }
+    }
+
+    function copyGatewayCard() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('5892101473230890').catch(() => {});
+      }
+      const btnText = document.getElementById('copy-btn-text');
+      if (btnText) {
+        btnText.textContent = 'کپی شد!';
+        setTimeout(() => { btnText.textContent = 'کپی'; }, 2000);
+      }
+    }
+
+    function confirmFinalPayment(e) {
+      e.preventDefault();
+      const ball = BALL_OPTIONS[getBallKey()];
+      const totalAmount = SLOT_PRICE + ball.price;
+      const mode = getPayMode();
+      const refCode = document.getElementById('final-ref-input').value.trim();
+      let payDesc = 'پرداخت در محل';
+      if (mode === 'full') payDesc = `پرداخت کامل ${formatToman(totalAmount)}`;
+      if (mode === 'deposit') payDesc = `پرداخت بیعانه ${formatToman(DEPOSIT_AMOUNT)}`;
+      if (refCode && mode !== 'none') payDesc += ` (پیگیری: ${toPersianDigits(refCode)})`;
+
+      document.getElementById('final-payment-form').hidden = true;
+      document.getElementById('final-receipt-text').textContent =
+        `درخواست شما (${ball.label}) با «${payDesc}» ثبت شد و پیامک به مدیریت (۰۹۱۴۹۲۰۷۸۹۹) ارسال گردید. پس از تایید مدیر، سانس قطعی می‌شود.`;
+      document.getElementById('final-receipt-state').hidden = false;
+    }
+
+    updateFinalPaymentMode();
+  </script>
+
+
+</body></html>

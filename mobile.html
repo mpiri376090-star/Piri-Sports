@@ -1,0 +1,1327 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجموعه‌های ورزشی پیری — نسخه موبایل</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00515A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F6B75',
+        'on-primary-container': '#9DE9F4',
+        'secondary': '#904D00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE932C',
+        'on-secondary-container': '#663500',
+        'surface': '#F7FAFA',
+        'surface-dim': '#D8DADB',
+        'surface-bright': '#F7FAFA',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F4F4',
+        'surface-container': '#ECEEEF',
+        'surface-container-high': '#E6E9E9',
+        'surface-container-highest': '#E0E3E3',
+        'on-surface': '#181C1D',
+        'surface-variant': '#DAE4E6',
+        'on-surface-variant': '#3F484A',
+        'outline': '#6F797A',
+        'outline-variant': '#BEC8CA',
+        'inverse-surface': '#2D3132',
+        'inverse-on-surface': '#EEF1F1',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#95F8A7',
+        'on-success-container': '#00210A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[884px] bg-surface text-on-surface font-body overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Mobile Top Header -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="w-full max-w-md mx-auto px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">sports_soccer</span>
+        </div>
+        <div>
+          <h1 class="font-headline text-display-lg-mobile text-on-surface leading-none" data-design-text-token="display-lg-mobile">
+            مجموعه‌های ورزشی پیری
+          </h1>
+          <p class="font-body text-label-sm text-on-surface-variant mt-0.5" data-design-text-token="label-sm">
+            رزرو آنلاین سالن امام علی (ع) و پیام نور
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- User Profile & History Button -->
+        <button type="button" id="profile-open-btn" onclick="openProfileModal()" aria-label="پروفایل کاربری و تاریخچه" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm">پروفایل</span>
+          <span id="profile-history-badge" class="px-1.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-sm tabular-nums">۲</span>
+        </button>
+
+        <!-- Manager-Only Panel Button -->
+        <button type="button" id="admin-open-btn" onclick="openAdminModal()" aria-label="پنل مدیریت" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">admin_panel_settings</span>
+          <span data-design-text-token="label-sm">مدیریت</span>
+          <span id="admin-pending-badge" class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm tabular-nums" hidden>۰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Mobile Flow -->
+  <main class="w-full max-w-md mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+    <!-- Step 1: Hall Switcher, Photos & 2-Month Date Selector -->
+    <section aria-labelledby="step-1-heading" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <h2 id="step-1-heading" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">
+          ۱. انتخاب سالن و تاریخ
+        </h2>
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-primary font-label text-label-sm" data-design-text-token="label-sm">تا ۲ ماه آینده</span>
+      </div>
+
+      <!-- COMPONENT: tabs-horizontal (Hall Switcher) -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+        <div role="tablist" aria-label="انتخاب سالن ورزشی" class="grid grid-cols-2 p-1 rounded-full bg-surface-container border border-outline-variant gap-1">
+          <button type="button" role="tab" id="tab-emam-ali" aria-selected="true" aria-controls="slots-panel" tabindex="0" onclick="selectHall(&#39;emam_ali&#39;)" class="py-2 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">سالن امام علی (ع)</span>
+          </button>
+          <button type="button" role="tab" id="tab-payam-noor" aria-selected="false" aria-controls="slots-panel" tabindex="-1" onclick="selectHall(&#39;payam_noor&#39;)" class="py-2 rounded-full text-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">سالن پیام نور</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Hall Compact Photo Card -->
+      <div id="mobile-hall-preview" class="rounded-DEFAULT border border-outline-variant bg-surface-container-low p-gutter-sm flex items-center gap-gutter-sm">
+        <img id="emam-ali-photo-slot" src="https://lh3.googleusercontent.com/aida/ALJJyrCd-FewHPGro6mdAHa8-UgK34Ishrz8D43h1-Lkzuz_ZJihzsiCcakCWwmix1wofOTY39y77ymJ40fTEHvpNf2t9AsuZ-pRfFpLqmnfsEhyC910R-frWOC3YtoepiT0-jNR_wusJtMnVnCgHuN3APSDzJuuGlI8HkKnE2YsQ1mushr-yQYemX0mi-rA0xmn0HnvnHqixOprZzDgWL2iEoOTQ2o5Y9fiFvVFgSi5JZb1MMuRv9bTEQ" alt="تصویر سالن ورزشی امام علی (ع)" class="w-20 h-16 object-cover rounded-DEFAULT border border-outline-variant shrink-0">
+        <img id="payam-noor-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrBv-6Q8Tiq9ObVx9d8qF3P-YzFAZ_VMuIE8SbBu3zXKVHYeYjWea9vFkDBu-cqumjvIQnCpO4_9WRxhGzkhZbeCxaiz12lm3UFzbJzJImN1DraKZ_Uzi9QxmpbLYgek94t8erGA-aFPvrkLBFQpbi39TFDla_rqNRlXDurGldz5wU6myJwSR5k1-Hhncr2z-7Uq0Ek3OHxMJw4ZepDgx9tC9c4cpbpWMWaziyDDwnJtHypcgtLJ-xhTMNA" alt="تصویر مجموعه ورزشی پیام نور" class="w-20 h-16 object-cover rounded-DEFAULT border border-outline-variant shrink-0" hidden>
+        <div class="flex flex-col gap-0.5 min-w-0">
+          <span id="hall-preview-title" class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">سالن امام علی (ع)</span>
+          <span id="hall-preview-specs" class="font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">سانس ۹۰ دقیقه • ۰۷:۳۰ تا ۲۴:۰۰</span>
+          <span id="hall-preview-price" class="font-title text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">تعرفه هر سانس: ۵۵۰,۰۰۰ تومان</span>
+        </div>
+      </div>
+
+      <!-- 2-Month (8-Week) Stepper + 7-Day Grid -->
+      <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-xs">
+          <button type="button" id="prev-week-btn" onclick="stepWeek(-1)" aria-label="هفته قبل" disabled class="w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface flex items-center justify-center disabled:opacity-40">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+          <select id="week-select" aria-label="انتخاب هفته" onchange="selectWeek(Number(this.value))" class="flex-1 rounded-full border border-outline-variant bg-surface-container-lowest px-3 py-1.5 font-label text-label-sm text-on-surface text-center tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="0">هفته ۱ (۲۲ تا ۲۸ آذر)</option>
+            <option value="1">هفته ۲ (۲۹ آذر تا ۵ دی)</option>
+            <option value="2">هفته ۳ (۶ تا ۱۲ دی)</option>
+            <option value="3">هفته ۴ (۱۳ تا ۱۹ دی)</option>
+            <option value="4">هفته ۵ (۲۰ تا ۲۶ دی)</option>
+            <option value="5">هفته ۶ (۲۷ دی تا ۳ بهمن)</option>
+            <option value="6">هفته ۷ (۴ تا ۱۰ بهمن)</option>
+            <option value="7">هفته ۸ (۱۱ تا ۱۷ بهمن)</option>
+          </select>
+          <button type="button" id="next-week-btn" onclick="stepWeek(1)" aria-label="هفته بعد" class="w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface flex items-center justify-center disabled:opacity-40">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          </button>
+        </div>
+
+        <div id="day-selector" class="grid grid-cols-4 gap-1.5" role="group" aria-label="انتخاب روز هفته">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 2: Time Slots List -->
+    <section id="slots-panel" aria-labelledby="step-2-heading" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div>
+          <h2 id="step-2-heading" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">
+            ۲. انتخاب سانس
+          </h2>
+          <p id="slots-summary-text" class="font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+            ۱۱ سانس • ۸ سانس آزاد
+          </p>
+        </div>
+
+        <div class="inline-flex items-center p-0.5 rounded-full bg-surface-container border border-outline-variant gap-0.5">
+          <button type="button" id="filter-all" onclick="setFilter(&#39;all&#39;)" class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm">
+            <span data-design-text-token="label-sm">همه</span>
+          </button>
+          <button type="button" id="filter-free" onclick="setFilter(&#39;free&#39;)" class="px-2.5 py-1 rounded-full text-on-surface-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">فقط آزاد</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="slots-grid" class="flex flex-col gap-gutter-xs">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Step 3: Reservation Form & Payment Gateway -->
+    <section id="step-3-section" aria-labelledby="step-3-heading">
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+        <header class="pb-gutter-xs border-b border-outline-variant">
+          <h2 id="step-3-heading" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">
+            ۳. ثبت درخواست رزرو
+          </h2>
+          <p class="font-body text-label-sm text-on-surface-variant mt-0.5" data-design-text-token="label-sm">
+            پس از انتخاب سانس، مشخصات خود را وارد کنید
+          </p>
+        </header>
+
+        <!-- Empty State -->
+        <div id="booking-empty-state" class="py-gutter-md px-gutter-sm rounded-md bg-surface-container-low text-center flex flex-col items-center gap-1.5">
+          <span class="material-symbols-outlined text-headline-lg text-primary" aria-hidden="true">touch_app</span>
+          <p class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">
+            هنوز سانسی انتخاب نشده است
+          </p>
+          <p class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+            از لیست بالا روی یکی از سانس‌های آزاد بزنید.
+          </p>
+        </div>
+
+        <!-- Active Booking Form -->
+        <form id="booking-form" onsubmit="submitBooking(event)" class="flex flex-col gap-gutter-md" hidden>
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">سالن و مدت</span>
+              <span id="summary-hall" class="font-title text-label-sm text-primary" data-design-text-token="label-sm"></span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">تاریخ و ساعت</span>
+              <span id="summary-datetime" class="font-title text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm"></span>
+            </div>
+            <div class="flex items-center justify-between pt-1 mt-1 border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">هزینه سانس</span>
+              <span id="summary-slot-price" class="font-title text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm"></span>
+            </div>
+            <div id="summary-ball-row" class="flex items-center justify-between" hidden>
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">اجاره توپ</span>
+              <span id="summary-ball-price" class="font-title text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm"></span>
+            </div>
+            <div class="flex items-center justify-between pt-1 border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">جمع کل</span>
+              <span id="summary-total-price" class="font-title text-title-md text-secondary tabular-nums" data-design-text-token="title-md"></span>
+            </div>
+          </div>
+
+          <!-- Required Customer Info -->
+          <label class="flex flex-col gap-1 w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">نام و نام خانوادگی *</span>
+            <input id="customer-name" type="text" required placeholder="مثلاً: رضا کریمی" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-1 w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">شماره تماس نفر اول *</span>
+            <input id="customer-phone-1" type="tel" dir="ltr" required placeholder="09123456789" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2.5 text-body-md text-on-surface text-left tabular-nums placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-1 w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">شماره تماس نفر دوم *</span>
+            <input id="customer-phone-2" type="tel" dir="ltr" required placeholder="09129876543" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2.5 text-body-md text-on-surface text-left tabular-nums placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <!-- Booking Type: Single vs Fixed Weekly -->
+          <fieldset class="flex flex-col gap-1.5">
+            <legend class="font-label text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">نوع رزرو سانس</legend>
+            <div class="grid grid-cols-2 gap-gutter-xs">
+              <label class="cursor-pointer">
+                <input type="radio" name="booking-type" value="single" checked onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="p-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">متفرقه (تک‌سانس)</span>
+                  <span class="block font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">فقط همین تاریخ</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="booking-type" value="fixed" onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="p-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">سانس ثابت (هفتگی)</span>
+                  <span class="block font-body text-label-sm text-primary" data-design-text-token="label-sm">رزرو برای هفته‌های بعد</span>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Optional Ball Rental -->
+          <fieldset class="flex flex-col gap-1.5">
+            <legend class="font-label text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">انتخاب توپ (اختیاری)</legend>
+            <div class="grid grid-cols-3 gap-gutter-xs">
+              <label class="cursor-pointer">
+                <input type="radio" name="ball-option" value="none" checked onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">بدون توپ</span>
+                  <span class="block font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="ball-option" value="normal" onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">توپ معمولی</span>
+                  <span class="block font-body text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۵۰,۰۰۰</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="ball-option" value="original" onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="p-2 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-center peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="block font-label text-label-sm text-on-surface" data-design-text-token="label-sm">توپ اورجینال</span>
+                  <span class="block font-body text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۱۰۰,۰۰۰</span>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Optional Payment Method -->
+          <fieldset class="flex flex-col gap-1.5">
+            <legend class="font-label text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">نحوه پرداخت (اختیاری)</legend>
+            <div class="flex flex-col gap-gutter-xs">
+              <label class="cursor-pointer">
+                <input type="radio" name="payment-option" value="none" checked onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">ثبت بدون پرداخت (پرداخت در محل)</span>
+                  <span class="font-title text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">۰ تومان</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment-option" value="deposit" onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">پرداخت بیعانه</span>
+                  <span class="font-title text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۲۰۰,۰۰۰ تومان</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment-option" value="full" onchange="updateSummaryTotals()" class="sr-only peer">
+                <div class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest peer-checked:border-primary peer-checked:bg-surface-variant">
+                  <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">پرداخت کل مبلغ</span>
+                  <span id="payment-full-amount" class="font-title text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">۵۵۰,۰۰۰ تومان</span>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Card-to-Card Payment Gateway Box -->
+          <div id="payment-gateway-box" class="rounded-md bg-surface-container-low border border-primary p-gutter-sm flex flex-col gap-gutter-sm" hidden>
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">credit_card</span>
+                <span class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">درگاه کارت‌به‌کارت</span>
+              </div>
+              <span id="gateway-amount-badge" class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">۲۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="rounded-DEFAULT bg-surface-container-lowest border border-outline-variant p-gutter-sm flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-title text-label-lg text-on-surface tabular-nums" dir="ltr" data-design-text-token="label-lg">5892-1014-7323-0890</span>
+                <button type="button" onclick="copyCardNumber()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-DEFAULT bg-surface-container text-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                  <span id="copy-card-label" data-design-text-token="label-sm">کپی</span>
+                </button>
+              </div>
+              <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">به نام: محمد پیری قدیم</span>
+            </div>
+            <input id="payment-ref-code" type="text" dir="ltr" placeholder="۴ رقم آخر کارت یا کد پیگیری (اختیاری)" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface text-left tabular-nums placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+
+          <div class="font-body text-label-sm text-on-surface-variant bg-surface-container-low rounded-DEFAULT px-3 py-2 flex items-start gap-gutter-xs" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">sms</span>
+            <span class="tabular-nums">برای ارسال پیامک باید سرویس پیامکی متصل شود و سانس پس از تایید نهایی قطعی خواهد شد.</span>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            <span id="submit-btn-label" data-design-text-token="label-lg">ارسال درخواست رزرو</span>
+          </button>
+        </form>
+
+        <!-- Pending Admin Approval State -->
+        <div id="booking-success-state" class="rounded-md bg-secondary-container text-on-secondary-container p-gutter-md flex flex-col gap-gutter-sm" hidden>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hourglass_top</span>
+            <h3 class="font-title text-title-md" data-design-text-token="title-md">درخواست در انتظار تایید مدیریت</h3>
+          </div>
+          <p id="success-details" class="font-body text-body-md tabular-nums" data-design-text-token="body-md"></p>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-on-secondary-container">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">کد پیگیری:</span>
+            <span id="success-code" class="font-title text-title-md tabular-nums" data-design-text-token="title-md">PIRI-4821</span>
+          </div>
+          <button type="button" onclick="resetAfterBooking()" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-DEFAULT bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg">
+            <span data-design-text-token="label-lg">ثبت درخواست برای سانس دیگر</span>
+          </button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Mobile Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant mt-gutter-md">
+    <div class="w-full max-w-md mx-auto px-gutter-md py-gutter-md flex flex-col gap-1 text-center text-label-sm text-on-surface-variant font-body tabular-nums">
+      <span class="font-title text-on-surface" data-design-text-token="label-lg">مجموعه‌های ورزشی پیری</span>
+      <span data-design-text-token="label-sm">پشتیبانی و پیامک رزرو: ۰۹۱۴۹۲۰۷۸۹۹</span>
+      <span data-design-text-token="label-sm">شماره کارت: <span dir="ltr" class="inline-block">5892-1014-7323-0890</span> (محمد پیری قدیم)</span>
+    </div>
+  </footer>
+
+  <!-- User Profile & Booking History Modal -->
+  <div id="profile-modal" class="fixed inset-0 z-50 bg-inverse-surface/60 flex items-center justify-center p-gutter-md" hidden>
+    <div class="w-full max-w-md bg-surface-container-lowest rounded-md border border-outline-variant shadow-lg flex flex-col max-h-[751px]" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+      <header class="px-gutter-md py-3 border-b border-outline-variant flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">account_circle</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">پروفایل و تاریخچه</h2>
+        </div>
+        <button type="button" onclick="closeProfileModal()" aria-label="بستن پروفایل" class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="p-gutter-md flex flex-col gap-gutter-md overflow-y-auto">
+        <!-- Customer Profile Form -->
+        <section class="rounded-DEFAULT bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-title text-label-lg text-on-surface flex items-center gap-1" data-design-text-token="label-lg">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">badge</span>
+              <span>اطلاعات کاربری</span>
+            </h3>
+            <span id="profile-saved-badge" class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" hidden>ذخیره شد</span>
+          </div>
+          <form onsubmit="saveUserProfile(event)" class="flex flex-col gap-gutter-xs">
+            <input id="profile-name" type="text" required placeholder="نام و نام خانوادگی" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <input id="profile-phone-1" type="tel" dir="ltr" required placeholder="شماره تماس اول (0912...)" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface text-left tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            <input id="profile-phone-2" type="tel" dir="ltr" required placeholder="شماره تماس دوم (0912...)" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface text-left tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            <button type="submit" class="mt-1 w-full inline-flex items-center justify-center gap-1.5 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+              <span data-design-text-token="label-sm">ذخیره اطلاعات پروفایل</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- User Booking History -->
+        <section class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-outline-variant">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-title text-label-lg text-on-surface flex items-center gap-1" data-design-text-token="label-lg">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">history</span>
+              <span>تاریخچه رزروها</span>
+            </h3>
+            <div class="inline-flex items-center p-0.5 rounded-full bg-surface-container border border-outline-variant gap-0.5">
+              <button type="button" id="history-filter-all" onclick="setHistoryFilter(&#39;all&#39;)" class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">همه</button>
+              <button type="button" id="history-filter-pending" onclick="setHistoryFilter(&#39;pending&#39;)" class="px-2 py-0.5 rounded-full text-on-surface-variant font-label text-label-sm">انتظار</button>
+              <button type="button" id="history-filter-confirmed" onclick="setHistoryFilter(&#39;confirmed&#39;)" class="px-2 py-0.5 rounded-full text-on-surface-variant font-label text-label-sm">تایید</button>
+              <button type="button" id="history-filter-cancelled" onclick="setHistoryFilter(&#39;cancelled&#39;)" class="px-2 py-0.5 rounded-full text-on-surface-variant font-label text-label-sm">لغو</button>
+            </div>
+          </div>
+          <div id="user-history-list" class="flex flex-col gap-gutter-xs"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Manager-Only Approval & Cancellation Modal -->
+  <div id="admin-modal" class="fixed inset-0 z-50 bg-inverse-surface/60 flex items-center justify-center p-gutter-md" hidden>
+    <div class="w-full max-w-md bg-surface-container-lowest rounded-md border border-outline-variant shadow-lg flex flex-col max-h-[751px]" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+      <header class="px-gutter-md py-3 border-b border-outline-variant flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">admin_panel_settings</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">پنل مدیریت</h2>
+        </div>
+        <button type="button" onclick="closeAdminModal()" aria-label="بستن پنل مدیریت" class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div id="admin-login-view" class="p-gutter-md flex flex-col gap-gutter-sm">
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          تایید یا کنسل کردن سانس فقط برای مدیر است. رمز مدیریت (<strong class="tabular-nums text-on-surface">7899</strong>) را وارد کنید.
+        </p>
+        <form onsubmit="unlockAdminPanel(event)" class="flex items-end gap-gutter-sm">
+          <label class="flex-1 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">رمز ورود مدیر</span>
+            <input id="admin-pin-input" type="password" dir="ltr" required placeholder="7899" inputmode="numeric" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md text-on-surface text-left tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+          <button type="submit" class="px-4 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">ورود</span>
+          </button>
+        </form>
+        <p id="admin-pin-error" class="font-body text-label-sm text-error" hidden>رمز وارد شده نادرست است.</p>
+      </div>
+
+      <div id="admin-dashboard-view" class="p-gutter-md flex flex-col gap-gutter-md overflow-y-auto" hidden>
+        <section class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">درخواست‌های در انتظار تایید</h3>
+          <div id="admin-pending-list" class="flex flex-col gap-gutter-xs"></div>
+        </section>
+
+        <section class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+          <h3 class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">سانس‌های تاییدشده</h3>
+          <div id="admin-confirmed-list" class="flex flex-col gap-gutter-xs"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const toPersianDigits = (str) => String(str).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    const formatToman = (amount) => `${toPersianDigits(amount.toLocaleString('en-US'))} تومان`;
+
+    const formatTime = (totalMins) => {
+      const h = Math.floor(totalMins / 60);
+      const m = totalMins % 60;
+      return toPersianDigits(`${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`);
+    };
+
+    const generateSlots = (startMins, endMins, stepMins, priceFn) => {
+      const slots = [];
+      let idx = 1;
+      for (let t = startMins; t + stepMins <= endMins; t += stepMins) {
+        slots.push({
+          id: idx,
+          startMins: t,
+          endMins: t + stepMins,
+          label: `${formatTime(t)} – ${formatTime(t + stepMins)}`,
+          price: priceFn(t, idx)
+        });
+        idx++;
+      }
+      return slots;
+    };
+
+    const BALL_PRICES = {
+      none: { label: 'بدون توپ', price: 0 },
+      normal: { label: 'توپ معمولی', price: 50000 },
+      original: { label: 'توپ اورجینال', price: 100000 }
+    };
+
+    const DEPOSIT_AMOUNT = 200000;
+
+    const HALLS = {
+      emam_ali: {
+        id: 'emam_ali',
+        name: 'سالن امام علی (ع)',
+        durationLabel: '۹۰ دقیقه',
+        specsLabel: 'سانس ۹۰ دقیقه • ۰۷:۳۰ تا ۲۴:۰۰',
+        priceSummary: 'تعرفه هر سانس: ۵۵۰,۰۰۰ تومان',
+        slots: generateSlots(7 * 60 + 30, 24 * 60, 90, () => 550000)
+      },
+      payam_noor: {
+        id: 'payam_noor',
+        name: 'سالن پیام نور',
+        durationLabel: '۷۵ دقیقه',
+        specsLabel: 'سانس ۷۵ دقیقه • ۰۸:۰۰ تا ۲۴:۱۵',
+        priceSummary: 'از ۴۵۰,۰۰۰ تا ۶۵۰,۰۰۰ تومان',
+        slots: generateSlots(8 * 60, 24 * 60 + 15, 75, (startMins) => {
+          if (startMins < 10 * 60 + 30) return 450000;
+          if (startMins < 16 * 60 + 45) return 550000;
+          return 650000;
+        })
+      }
+    };
+
+    const BASE_DAYS = [
+      { id: 'sat', name: 'شنبه', dayNum: 22 },
+      { id: 'sun', name: 'یکشنبه', dayNum: 23 },
+      { id: 'mon', name: 'دوشنبه', dayNum: 24 },
+      { id: 'tue', name: 'سه‌شنبه', dayNum: 25 },
+      { id: 'wed', name: 'چهارشنبه', dayNum: 26 },
+      { id: 'thu', name: 'پنج‌شنبه', dayNum: 27 },
+      { id: 'fri', name: 'جمعه', dayNum: 28 }
+    ];
+
+    function getDayLabel(dayId, weekOffset) {
+      const base = BASE_DAYS.find((d) => d.id === dayId);
+      const totalDay = base.dayNum + weekOffset * 7;
+      if (totalDay <= 30) return `${toPersianDigits(totalDay)} آذر`;
+      if (totalDay <= 60) return `${toPersianDigits(totalDay - 30)} دی`;
+      return `${toPersianDigits(totalDay - 60)} بهمن`;
+    }
+
+    const fixedReservations = new Map([
+      ['emam_ali|sat|7', { name: 'تیم شهید بهشتی', startWeek: 0 }],
+      ['emam_ali|sat|9', { name: 'باشگاه امید', startWeek: 0 }],
+      ['emam_ali|thu|8', { name: 'تیم پیشکسوتان', startWeek: 0 }],
+      ['payam_noor|sat|8', { name: 'تیم پیام', startWeek: 0 }],
+      ['payam_noor|sat|10', { name: 'تیم جوانان', startWeek: 0 }]
+    ]);
+
+    const singleReservations = new Map([
+      ['0|emam_ali|sat|3', { name: 'علی رضایی' }],
+      ['0|payam_noor|sat|4', { name: 'مهدی حسینی' }],
+      ['0|payam_noor|sat|12', { name: 'حسین احمدی' }]
+    ]);
+
+    let pendingRequests = [];
+    let adminUnlocked = false;
+    const ADMIN_PIN = '7899';
+
+    let state = {
+      hallId: 'emam_ali',
+      weekOffset: 0,
+      dayId: 'sat',
+      filter: 'all',
+      selectedSlotId: null
+    };
+
+    function getSlotStatus(hallId, dayId, weekOffset, slotId) {
+      const fixedKey = `${hallId}|${dayId}|${slotId}`;
+      const fixedInfo = fixedReservations.get(fixedKey);
+      if (fixedInfo && weekOffset >= fixedInfo.startWeek) {
+        return { status: 'reserved', type: 'fixed', info: fixedInfo };
+      }
+
+      const singleKey = `${weekOffset}|${hallId}|${dayId}|${slotId}`;
+      const singleInfo = singleReservations.get(singleKey);
+      if (singleInfo) {
+        return { status: 'reserved', type: 'single', info: singleInfo };
+      }
+
+      const pendingReq = pendingRequests.find((r) =>
+        r.hallId === hallId &&
+        r.dayId === dayId &&
+        r.slotId === slotId &&
+        (r.bookingType === 'fixed' ? weekOffset >= r.weekOffset : r.weekOffset === weekOffset)
+      );
+      if (pendingReq) {
+        return { status: 'pending', type: pendingReq.bookingType, info: pendingReq };
+      }
+
+      return { status: 'free', type: null, info: null };
+    }
+
+    function selectHall(hallId) {
+      state.hallId = hallId;
+      state.selectedSlotId = null;
+
+      const tabEmam = document.getElementById('tab-emam-ali');
+      const tabPayam = document.getElementById('tab-payam-noor');
+      const activeClasses = ['bg-primary', 'text-on-primary'];
+      const inactiveClasses = ['text-on-surface-variant'];
+
+      if (hallId === 'emam_ali') {
+        tabEmam.setAttribute('aria-selected', 'true');
+        tabEmam.classList.add(...activeClasses);
+        tabEmam.classList.remove(...inactiveClasses);
+        tabPayam.setAttribute('aria-selected', 'false');
+        tabPayam.classList.remove(...activeClasses);
+        tabPayam.classList.add(...inactiveClasses);
+        document.getElementById('emam-ali-photo-slot').hidden = false;
+        document.getElementById('payam-noor-photo').hidden = true;
+      } else {
+        tabPayam.setAttribute('aria-selected', 'true');
+        tabPayam.classList.add(...activeClasses);
+        tabPayam.classList.remove(...inactiveClasses);
+        tabEmam.setAttribute('aria-selected', 'false');
+        tabEmam.classList.remove(...activeClasses);
+        tabEmam.classList.add(...inactiveClasses);
+        document.getElementById('emam-ali-photo-slot').hidden = true;
+        document.getElementById('payam-noor-photo').hidden = false;
+      }
+
+      const hall = HALLS[hallId];
+      document.getElementById('hall-preview-title').textContent = hall.name;
+      document.getElementById('hall-preview-specs').textContent = hall.specsLabel;
+      document.getElementById('hall-preview-price').textContent = hall.priceSummary;
+
+      renderAll();
+    }
+
+    function selectWeek(weekOffset) {
+      const clamped = Math.max(0, Math.min(7, weekOffset));
+      state.weekOffset = clamped;
+      state.selectedSlotId = null;
+      document.getElementById('week-select').value = String(clamped);
+      document.getElementById('prev-week-btn').disabled = clamped === 0;
+      document.getElementById('next-week-btn').disabled = clamped === 7;
+      renderAll();
+    }
+
+    function stepWeek(delta) {
+      selectWeek(state.weekOffset + delta);
+    }
+
+    function selectDay(dayId) {
+      state.dayId = dayId;
+      state.selectedSlotId = null;
+      renderAll();
+    }
+
+    function setFilter(filter) {
+      state.filter = filter;
+      const btnAll = document.getElementById('filter-all');
+      const btnFree = document.getElementById('filter-free');
+      const active = ['bg-primary', 'text-on-primary'];
+      const inactive = ['text-on-surface-variant'];
+
+      if (filter === 'all') {
+        btnAll.classList.add(...active);
+        btnAll.classList.remove(...inactive);
+        btnFree.classList.remove(...active);
+        btnFree.classList.add(...inactive);
+      } else {
+        btnFree.classList.add(...active);
+        btnFree.classList.remove(...inactive);
+        btnAll.classList.remove(...active);
+        btnAll.classList.add(...inactive);
+      }
+      renderSlots();
+    }
+
+    function selectSlot(slotId) {
+      const slotState = getSlotStatus(state.hallId, state.dayId, state.weekOffset, slotId);
+      if (slotState.status !== 'free') return;
+      state.selectedSlotId = slotId;
+      renderSlots();
+      renderBookingPanel();
+      const target = document.getElementById('step-3-section');
+      if (target && target.scrollIntoView) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function renderDays() {
+      const container = document.getElementById('day-selector');
+      container.innerHTML = BASE_DAYS.map((day) => {
+        const isSelected = day.id === state.dayId;
+        const dateStr = getDayLabel(day.id, state.weekOffset);
+        const stateCls = isSelected
+          ? 'bg-primary text-on-primary border-primary shadow-sm'
+          : 'bg-surface-container-low text-on-surface border-outline-variant';
+
+        return `
+          <button type="button" onclick="selectDay('${day.id}')" class="flex flex-col items-center justify-center py-2 px-1 rounded-DEFAULT border text-center ${stateCls}" aria-pressed="${isSelected}">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">${day.name}</span>
+            <span class="font-title text-label-sm tabular-nums" data-design-text-token="label-sm">${dateStr}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderSlots() {
+      const hall = HALLS[state.hallId];
+      const day = BASE_DAYS.find((d) => d.id === state.dayId);
+      const dateStr = getDayLabel(day.id, state.weekOffset);
+
+      const slotsWithStatus = hall.slots.map((slot) => ({
+        slot,
+        ...getSlotStatus(state.hallId, state.dayId, state.weekOffset, slot.id)
+      }));
+
+      const freeCount = slotsWithStatus.filter((item) => item.status === 'free').length;
+      document.getElementById('slots-summary-text').textContent =
+        `${day.name} ${dateStr} • ${toPersianDigits(freeCount)} سانس آزاد از ${toPersianDigits(hall.slots.length)}`;
+
+      const visibleItems = state.filter === 'free'
+        ? slotsWithStatus.filter((item) => item.status === 'free')
+        : slotsWithStatus;
+
+      const grid = document.getElementById('slots-grid');
+      grid.innerHTML = visibleItems.map(({ slot, status, type }) => {
+        const isSelected = state.selectedSlotId === slot.id;
+        const priceText = formatToman(slot.price);
+
+        if (status === 'reserved') {
+          const badgeLabel = type === 'fixed' ? 'رزرو ثابت' : 'رزروشده';
+          return `
+            <button type="button" disabled class="w-full text-right bg-surface-container-low rounded-DEFAULT border border-outline-variant px-3 py-2.5 opacity-60 cursor-not-allowed flex items-center justify-between gap-2">
+              <div class="flex flex-col">
+                <span class="font-title text-label-lg text-on-surface-variant tabular-nums line-through whitespace-nowrap" data-design-text-token="label-lg">${slot.label}</span>
+                <span class="font-body text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">${hall.durationLabel} • ${priceText}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">${badgeLabel}</span>
+            </button>
+          `;
+        }
+
+        if (status === 'pending') {
+          const pendingLabel = type === 'fixed' ? 'انتظار تایید (ثابت)' : 'در انتظار تایید';
+          return `
+            <button type="button" disabled class="w-full text-right bg-surface-container-low rounded-DEFAULT border border-secondary px-3 py-2.5 cursor-not-allowed flex items-center justify-between gap-2">
+              <div class="flex flex-col">
+                <span class="font-title text-label-lg text-on-surface tabular-nums whitespace-nowrap" data-design-text-token="label-lg">${slot.label}</span>
+                <span class="font-body text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">${hall.durationLabel} • ${priceText}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">${pendingLabel}</span>
+            </button>
+          `;
+        }
+
+        if (isSelected) {
+          return `
+            <button type="button" onclick="selectSlot(${slot.id})" aria-pressed="true" class="w-full text-right bg-primary text-on-primary rounded-DEFAULT border border-primary px-3 py-2.5 shadow-sm flex items-center justify-between gap-2">
+              <div class="flex flex-col">
+                <span class="font-title text-label-lg text-on-primary tabular-nums whitespace-nowrap" data-design-text-token="label-lg">${slot.label}</span>
+                <span class="font-body text-label-sm text-on-primary-container tabular-nums" data-design-text-token="label-sm">${hall.durationLabel} • ${priceText}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">انتخاب‌شده</span>
+            </button>
+          `;
+        }
+
+        return `
+          <button type="button" onclick="selectSlot(${slot.id})" aria-pressed="false" class="w-full text-right bg-surface-container-lowest rounded-DEFAULT border border-outline-variant px-3 py-2.5 hover:border-primary flex items-center justify-between gap-2">
+            <div class="flex flex-col">
+              <span class="font-title text-label-lg text-on-surface tabular-nums whitespace-nowrap" data-design-text-token="label-lg">${slot.label}</span>
+              <span class="font-body text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">${hall.durationLabel} • ${priceText}</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">آزاد</span>
+          </button>
+        `;
+      }).join('');
+
+      updateAdminBadge();
+    }
+
+    function getSelectedBookingType() {
+      const checked = document.querySelector('input[name="booking-type"]:checked');
+      return checked ? checked.value : 'single';
+    }
+
+    function getSelectedBall() {
+      const checked = document.querySelector('input[name="ball-option"]:checked');
+      return checked ? checked.value : 'none';
+    }
+
+    function getSelectedPayment() {
+      const checked = document.querySelector('input[name="payment-option"]:checked');
+      return checked ? checked.value : 'none';
+    }
+
+    function updateSummaryTotals() {
+      if (!state.selectedSlotId) return;
+      const hall = HALLS[state.hallId];
+      const slot = hall.slots.find((s) => s.id === state.selectedSlotId);
+      const ball = BALL_PRICES[getSelectedBall()];
+      const total = slot.price + ball.price;
+      const payKey = getSelectedPayment();
+
+      document.getElementById('summary-slot-price').textContent = formatToman(slot.price);
+      const ballRow = document.getElementById('summary-ball-row');
+      if (ball.price > 0) {
+        ballRow.hidden = false;
+        document.getElementById('summary-ball-price').textContent = `${ball.label} (${formatToman(ball.price)})`;
+      } else {
+        ballRow.hidden = true;
+      }
+
+      document.getElementById('summary-total-price').textContent = formatToman(total);
+      document.getElementById('payment-full-amount').textContent = formatToman(total);
+
+      const gatewayBox = document.getElementById('payment-gateway-box');
+      const gatewayBadge = document.getElementById('gateway-amount-badge');
+      const submitLabel = document.getElementById('submit-btn-label');
+
+      if (payKey === 'deposit') {
+        gatewayBox.hidden = false;
+        gatewayBadge.textContent = formatToman(DEPOSIT_AMOUNT);
+        submitLabel.textContent = `ارسال درخواست و پرداخت بیعانه (${formatToman(DEPOSIT_AMOUNT)})`;
+      } else if (payKey === 'full') {
+        gatewayBox.hidden = false;
+        gatewayBadge.textContent = formatToman(total);
+        submitLabel.textContent = `ارسال درخواست و پرداخت کل (${formatToman(total)})`;
+      } else {
+        gatewayBox.hidden = true;
+        submitLabel.textContent = 'ارسال درخواست رزرو';
+      }
+    }
+
+    function copyCardNumber() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('5892101473230890').catch(() => {});
+      }
+      const label = document.getElementById('copy-card-label');
+      if (label) {
+        label.textContent = 'کپی شد!';
+        setTimeout(() => { label.textContent = 'کپی'; }, 2000);
+      }
+    }
+
+    function renderBookingPanel() {
+      const emptyEl = document.getElementById('booking-empty-state');
+      const formEl = document.getElementById('booking-form');
+      const successEl = document.getElementById('booking-success-state');
+      successEl.hidden = true;
+
+      if (!state.selectedSlotId) {
+        emptyEl.hidden = false;
+        formEl.hidden = true;
+        return;
+      }
+
+      const hall = HALLS[state.hallId];
+      const day = BASE_DAYS.find((d) => d.id === state.dayId);
+      const dateStr = getDayLabel(day.id, state.weekOffset);
+      const slot = hall.slots.find((s) => s.id === state.selectedSlotId);
+
+      document.getElementById('summary-hall').textContent = `${hall.name} • ${hall.durationLabel}`;
+      document.getElementById('summary-datetime').textContent = `${day.name} ${dateStr} • ${slot.label}`;
+      updateSummaryTotals();
+
+      emptyEl.hidden = true;
+      formEl.hidden = false;
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      if (!state.selectedSlotId) return;
+
+      const name = document.getElementById('customer-name').value.trim();
+      const phone1 = document.getElementById('customer-phone-1').value.trim();
+      const phone2 = document.getElementById('customer-phone-2').value.trim();
+      const refCode = document.getElementById('payment-ref-code').value.trim();
+      const hall = HALLS[state.hallId];
+      const day = BASE_DAYS.find((d) => d.id === state.dayId);
+      const dateStr = getDayLabel(day.id, state.weekOffset);
+      const slot = hall.slots.find((s) => s.id === state.selectedSlotId);
+      const bookingType = getSelectedBookingType();
+      const bookingTypeLabel = bookingType === 'fixed' ? 'سانس ثابت (هفتگی)' : 'متفرقه (تک‌سانس)';
+      const ball = BALL_PRICES[getSelectedBall()];
+      const payKey = getSelectedPayment();
+      const total = slot.price + ball.price;
+
+      let paymentText = 'پرداخت در محل';
+      if (payKey === 'deposit') paymentText = `بیعانه ${formatToman(DEPOSIT_AMOUNT)} به کارت محمد پیری قدیم`;
+      if (payKey === 'full') paymentText = `پرداخت کامل ${formatToman(total)} به کارت محمد پیری قدیم`;
+      if (refCode && payKey !== 'none') paymentText += ` (پیگیری: ${toPersianDigits(refCode)})`;
+
+      const trackingCode = `PIRI-${toPersianDigits(Math.floor(1000 + Math.random() * 9000))}`;
+      const reqId = Date.now();
+
+      pendingRequests.push({
+        id: reqId,
+        hallId: state.hallId,
+        dayId: state.dayId,
+        weekOffset: state.weekOffset,
+        slotId: state.selectedSlotId,
+        bookingType,
+        bookingTypeLabel,
+        name,
+        phone1,
+        phone2,
+        ballLabel: ball.label,
+        paymentText,
+        trackingCode,
+        slotLabel: slot.label,
+        dateLabel: `${day.name} ${dateStr}`
+      });
+
+      userProfile = { name, phone1, phone2 };
+      saveStorage('piri_user_profile', userProfile);
+
+      userHistory.unshift({
+        reqId,
+        trackingCode,
+        hallName: hall.name,
+        dateLabel: `${day.name} ${dateStr}`,
+        slotLabel: slot.label,
+        bookingTypeLabel,
+        ballLabel: ball.label,
+        paymentText,
+        totalText: formatToman(total),
+        status: 'pending',
+        reservationKey: bookingType === 'fixed'
+          ? `${state.hallId}|${state.dayId}|${state.selectedSlotId}`
+          : `${state.weekOffset}|${state.hallId}|${state.dayId}|${state.selectedSlotId}`
+      });
+      saveStorage('piri_user_history', userHistory);
+      updateProfileBadge();
+
+      document.getElementById('booking-form').hidden = true;
+      document.getElementById('booking-empty-state').hidden = true;
+      document.getElementById('success-details').textContent =
+        `${name} عزیز، درخواست ${bookingTypeLabel} شما برای ${hall.name} (${day.name} ${dateStr} ساعت ${slot.label}) ثبت شد و در نسخه فعلی پیامک ارسال نمی‌شود؛ درخواست به‌صورت آزمایشی در همین مرورگر ثبت شد. رزرو پس از تایید مدیر قطعی می‌شود.`;
+      document.getElementById('success-code').textContent = trackingCode;
+      document.getElementById('booking-success-state').hidden = false;
+
+      state.selectedSlotId = null;
+      renderSlots();
+    }
+
+    function resetAfterBooking() {
+      document.getElementById('customer-name').value = userProfile.name || '';
+      document.getElementById('customer-phone-1').value = userProfile.phone1 || '';
+      document.getElementById('customer-phone-2').value = userProfile.phone2 || '';
+      document.getElementById('payment-ref-code').value = '';
+      document.querySelector('input[name="booking-type"][value="single"]').checked = true;
+      document.querySelector('input[name="ball-option"][value="none"]').checked = true;
+      document.querySelector('input[name="payment-option"][value="none"]').checked = true;
+      renderBookingPanel();
+    }
+
+    function updateAdminBadge() {
+      const badge = document.getElementById('admin-pending-badge');
+      if (pendingRequests.length > 0) {
+        badge.hidden = false;
+        badge.textContent = toPersianDigits(pendingRequests.length);
+      } else {
+        badge.hidden = true;
+      }
+    }
+
+    function openAdminModal() {
+      document.getElementById('admin-modal').hidden = false;
+      document.getElementById('admin-pin-error').hidden = true;
+      if (adminUnlocked) {
+        document.getElementById('admin-login-view').hidden = true;
+        document.getElementById('admin-dashboard-view').hidden = false;
+        renderAdminLists();
+      } else {
+        document.getElementById('admin-login-view').hidden = false;
+        document.getElementById('admin-dashboard-view').hidden = true;
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('admin-modal').hidden = true;
+    }
+
+    function unlockAdminPanel(e) {
+      e.preventDefault();
+      if (document.getElementById('admin-pin-input').value.trim() === ADMIN_PIN) {
+        adminUnlocked = true;
+        document.getElementById('admin-pin-input').value = '';
+        document.getElementById('admin-pin-error').hidden = true;
+        document.getElementById('admin-login-view').hidden = true;
+        document.getElementById('admin-dashboard-view').hidden = false;
+        renderAdminLists();
+      } else {
+        document.getElementById('admin-pin-error').hidden = false;
+      }
+    }
+
+    function approveRequest(reqId) {
+      const idx = pendingRequests.findIndex((r) => r.id === reqId);
+      if (idx === -1) return;
+      const req = pendingRequests[idx];
+      pendingRequests.splice(idx, 1);
+      if (req.bookingType === 'fixed') {
+        fixedReservations.set(`${req.hallId}|${req.dayId}|${req.slotId}`, { name: req.name, startWeek: req.weekOffset });
+      } else {
+        singleReservations.set(`${req.weekOffset}|${req.hallId}|${req.dayId}|${req.slotId}`, { name: req.name });
+      }
+      const histItem = userHistory.find((h) => h.reqId === reqId);
+      if (histItem) {
+        histItem.status = 'confirmed';
+        saveStorage('piri_user_history', userHistory);
+      }
+      renderSlots();
+      renderAdminLists();
+      renderUserHistory();
+    }
+
+    function cancelPendingRequest(reqId) {
+      pendingRequests = pendingRequests.filter((r) => r.id !== reqId);
+      const histItem = userHistory.find((h) => h.reqId === reqId);
+      if (histItem) {
+        histItem.status = 'cancelled';
+        saveStorage('piri_user_history', userHistory);
+      }
+      renderSlots();
+      renderAdminLists();
+      renderUserHistory();
+    }
+
+    function cancelConfirmedReservation(key, isFixed) {
+      if (isFixed) fixedReservations.delete(key);
+      else singleReservations.delete(key);
+      userHistory.forEach((h) => {
+        if (h.reservationKey === key && h.status === 'confirmed') {
+          h.status = 'cancelled';
+        }
+      });
+      saveStorage('piri_user_history', userHistory);
+      renderSlots();
+      renderAdminLists();
+      renderUserHistory();
+    }
+
+    function renderAdminLists() {
+      const pendingListEl = document.getElementById('admin-pending-list');
+      if (pendingRequests.length === 0) {
+        pendingListEl.innerHTML = `<p class="font-body text-label-sm text-on-surface-variant bg-surface-container-low rounded-DEFAULT p-3">درخواستی در انتظار تایید نیست.</p>`;
+      } else {
+        pendingListEl.innerHTML = pendingRequests.map((req) => {
+          const hall = HALLS[req.hallId];
+          return `
+            <div class="rounded-DEFAULT border border-outline-variant bg-surface-container-low p-3 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-label-lg text-on-surface">${req.name}</span>
+                <span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">${req.bookingTypeLabel}</span>
+              </div>
+              <span class="font-body text-label-sm text-on-surface-variant tabular-nums">${hall.name} • ${req.dateLabel} • ${req.slotLabel}</span>
+              <span class="font-body text-label-sm text-on-surface-variant tabular-nums">${toPersianDigits(req.phone1)} / ${toPersianDigits(req.phone2)}</span>
+              <div class="flex items-center gap-2 pt-1">
+                <button type="button" onclick="approveRequest(${req.id})" class="flex-1 py-1.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm">تایید نهایی</button>
+                <button type="button" onclick="cancelPendingRequest(${req.id})" class="flex-1 py-1.5 rounded-DEFAULT bg-error-container text-on-error-container font-label text-label-sm">کنسل کردن</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const confirmedListEl = document.getElementById('admin-confirmed-list');
+      const items = [];
+      fixedReservations.forEach((info, key) => {
+        const [hallId, dayId, slotIdStr] = key.split('|');
+        const hall = HALLS[hallId];
+        const day = BASE_DAYS.find((d) => d.id === dayId);
+        const slot = hall.slots.find((s) => s.id === Number(slotIdStr));
+        items.push({ key, isFixed: true, badge: 'ثابت', title: info.name, subtitle: `${hall.name} • هر ${day.name} ${slot.label}` });
+      });
+      singleReservations.forEach((info, key) => {
+        const [weekStr, hallId, dayId, slotIdStr] = key.split('|');
+        const hall = HALLS[hallId];
+        const day = BASE_DAYS.find((d) => d.id === dayId);
+        const dateStr = getDayLabel(dayId, Number(weekStr));
+        const slot = hall.slots.find((s) => s.id === Number(slotIdStr));
+        items.push({ key, isFixed: false, badge: 'تک‌سانس', title: info.name, subtitle: `${hall.name} • ${day.name} ${dateStr} ${slot.label}` });
+      });
+
+      confirmedListEl.innerHTML = items.length === 0
+        ? `<p class="font-body text-label-sm text-on-surface-variant bg-surface-container-low rounded-DEFAULT p-3">سانس تاییدشده‌ای نیست.</p>`
+        : items.map((item) => `
+          <div class="rounded-DEFAULT border border-outline-variant bg-surface-container-lowest p-2.5 flex items-center justify-between gap-2">
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-label-sm text-on-surface">${item.title} (${item.badge})</span>
+              <span class="font-body text-label-sm text-on-surface-variant tabular-nums">${item.subtitle}</span>
+            </div>
+            <button type="button" onclick="cancelConfirmedReservation('${item.key}', ${item.isFixed})" class="px-2.5 py-1 rounded-DEFAULT bg-error-container text-on-error-container font-label text-label-sm shrink-0">کنسل</button>
+          </div>
+        `).join('');
+    }
+
+    // --- User Profile & History ---
+    function loadStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (_) {
+        return fallback;
+      }
+    }
+
+    function saveStorage(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (_) {}
+    }
+
+    let userProfile = loadStorage('piri_user_profile', {
+      name: 'رضا کریمی',
+      phone1: '09141112233',
+      phone2: '09144445566'
+    });
+
+    let userHistory = loadStorage('piri_user_history', [
+      {
+        reqId: 1001,
+        trackingCode: 'PIRI-۳۴۱۲',
+        hallName: 'سالن پیام نور',
+        dateLabel: 'شنبه ۲۲ آذر',
+        slotLabel: '۱۱:۴۵ – ۱۳:۰۰',
+        bookingTypeLabel: 'متفرقه (تک‌سانس)',
+        ballLabel: 'توپ اورجینال',
+        paymentText: 'پرداخت کامل ۶۵۰,۰۰۰ تومان',
+        totalText: '۶۵۰,۰۰۰ تومان',
+        status: 'confirmed',
+        reservationKey: '0|payam_noor|sat|4'
+      },
+      {
+        reqId: 1002,
+        trackingCode: 'PIRI-۲۱۹۸',
+        hallName: 'سالن امام علی (ع)',
+        dateLabel: 'پنج‌شنبه ۲۷ آذر',
+        slotLabel: '۱۸:۰۰ – ۱۹:۳۰',
+        bookingTypeLabel: 'سانس ثابت (هفتگی)',
+        ballLabel: 'بدون توپ',
+        paymentText: 'بیعانه ۲۰۰,۰۰۰ تومان',
+        totalText: '۵۵۰,۰۰۰ تومان',
+        status: 'confirmed',
+        reservationKey: 'emam_ali|thu|8'
+      }
+    ]);
+
+    let historyFilter = 'all';
+
+    function updateProfileBadge() {
+      const badge = document.getElementById('profile-history-badge');
+      if (badge) badge.textContent = toPersianDigits(userHistory.length);
+    }
+
+    function applyProfileToBookingForm() {
+      const nameEl = document.getElementById('customer-name');
+      const p1El = document.getElementById('customer-phone-1');
+      const p2El = document.getElementById('customer-phone-2');
+      if (nameEl && !nameEl.value) nameEl.value = userProfile.name || '';
+      if (p1El && !p1El.value) p1El.value = userProfile.phone1 || '';
+      if (p2El && !p2El.value) p2El.value = userProfile.phone2 || '';
+    }
+
+    function openProfileModal() {
+      document.getElementById('profile-name').value = userProfile.name || '';
+      document.getElementById('profile-phone-1').value = userProfile.phone1 || '';
+      document.getElementById('profile-phone-2').value = userProfile.phone2 || '';
+      document.getElementById('profile-saved-badge').hidden = true;
+      renderUserHistory();
+      document.getElementById('profile-modal').hidden = false;
+    }
+
+    function closeProfileModal() {
+      document.getElementById('profile-modal').hidden = true;
+    }
+
+    function saveUserProfile(e) {
+      e.preventDefault();
+      userProfile = {
+        name: document.getElementById('profile-name').value.trim(),
+        phone1: document.getElementById('profile-phone-1').value.trim(),
+        phone2: document.getElementById('profile-phone-2').value.trim()
+      };
+      saveStorage('piri_user_profile', userProfile);
+      document.getElementById('customer-name').value = userProfile.name;
+      document.getElementById('customer-phone-1').value = userProfile.phone1;
+      document.getElementById('customer-phone-2').value = userProfile.phone2;
+      const badge = document.getElementById('profile-saved-badge');
+      badge.hidden = false;
+      setTimeout(() => { badge.hidden = true; }, 2500);
+    }
+
+    function setHistoryFilter(filter) {
+      historyFilter = filter;
+      ['all', 'pending', 'confirmed', 'cancelled'].forEach((key) => {
+        const btn = document.getElementById(`history-filter-${key}`);
+        if (!btn) return;
+        if (key === filter) {
+          btn.className = 'px-2 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm';
+        } else {
+          btn.className = 'px-2 py-0.5 rounded-full text-on-surface-variant font-label text-label-sm';
+        }
+      });
+      renderUserHistory();
+    }
+
+    function renderUserHistory() {
+      const listEl = document.getElementById('user-history-list');
+      if (!listEl) return;
+      const items = historyFilter === 'all'
+        ? userHistory
+        : userHistory.filter((item) => item.status === historyFilter);
+
+      if (items.length === 0) {
+        listEl.innerHTML = `<p class="font-body text-label-sm text-on-surface-variant bg-surface-container-low rounded-DEFAULT p-3">موردی در این بخش نیست.</p>`;
+        return;
+      }
+
+      const statusMeta = {
+        pending: { label: 'در انتظار تایید', cls: 'bg-secondary-container text-on-secondary-container' },
+        confirmed: { label: 'تاییدشده', cls: 'bg-success-container text-on-success-container' },
+        cancelled: { label: 'لغوشده', cls: 'bg-error-container text-on-error-container' }
+      };
+
+      listEl.innerHTML = items.map((item) => {
+        const meta = statusMeta[item.status] || statusMeta.pending;
+        return `
+          <div class="rounded-DEFAULT border border-outline-variant bg-surface-container-lowest p-3 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-title text-label-lg text-on-surface">${item.hallName}</span>
+              <span class="px-2 py-0.5 rounded-full font-label text-label-sm ${meta.cls}">${meta.label}</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-label-sm text-on-surface-variant font-body tabular-nums">
+              <span>${item.dateLabel} • ${item.slotLabel}</span>
+              <span class="font-title text-primary">${item.totalText}</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1 border-t border-outline-variant text-label-sm text-on-surface-variant font-body tabular-nums">
+              <span>${item.bookingTypeLabel} • ${item.ballLabel}</span>
+              <span>کد: <strong class="text-on-surface">${item.trackingCode}</strong></span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      renderDays();
+      renderSlots();
+      renderBookingPanel();
+      applyProfileToBookingForm();
+      updateProfileBadge();
+    }
+
+    renderAll();
+  </script>
+
+
+</body></html>
